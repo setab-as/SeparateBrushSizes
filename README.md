@@ -2,6 +2,8 @@
 
 A mod for Cities: Skylines (the first game). Each brush tool remembers its own brush size and strength.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866893783)**
+
 [Extra Landscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307) has one brush panel for trees, props and terrain, so a size set for one tool carries over to the next. With this mod, every tool goes back to the size and strength last used with it.
 
 ## What it remembers
@@ -9,22 +11,6 @@ A mod for Cities: Skylines (the first game). Each brush tool remembers its own b
 Trees, props, shift, level, soften, slope, ditch and sand. Sizes are kept between sessions and shared by all cities. The mod's options have a button to reset them.
 
 It works in cities only, not in the map or asset editors, and stores nothing in the save. Brush shape is still shared between tools.
-
-## Building
-
-You need Windows with .NET Framework 3.5, and the game installed. In PowerShell:
-
-```powershell
-.\test.ps1      # runs the logic tests, does not need the game
-.\build.ps1     # compiles the mod against the game's files
-.\install.ps1   # copies it to your local Mods folder (close the game first)
-```
-
-If the game is not in the default Steam folder:
-
-```powershell
-.\build.ps1 -Game 'D:\SteamLibrary\steamapps\common\Cities_Skylines'
-```
 
 ## How it works
 
