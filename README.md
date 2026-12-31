@@ -33,3 +33,7 @@ If the game is not in the default Steam folder:
 - `GameBrushSliders` moves the sliders in the game's own brush panel, so no methods are patched.
 - `DitchFlag` tells ditch apart from shift, which are the same tool inside the game.
 - `BrushMemory` loads and saves `SeparateBrushSizes.xml` in the game's settings folder.
+
+## License
+
+[MIT](LICENSE)
