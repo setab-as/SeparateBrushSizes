@@ -1,6 +1,6 @@
 # Separate Brush Sizes
 
-![Separate Brush Sizes: trees, terrain and props each with their own size](workshop/PreviewImage.png)
+![Separate Brush Sizes: trees, terrain and props each with their own size](PreviewImage.png)
 
 A mod for Cities: Skylines (the first game). Each brush tool remembers its own brush size and strength.
 
