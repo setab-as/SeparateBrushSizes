@@ -1,0 +1,33 @@
+﻿TITLE
+Separate Brush Sizes
+
+DESCRIPTION
+Each brush tool remembers its own brush size and strength.
+
+Extra Landscaping Tools has one brush panel for trees, props and terrain, so a size you set for one tool carries over to the next. With this mod, every tool goes back to the size and strength you last used with it.
+
+[h1]What it remembers[/h1]
+[list]
+[*]Trees
+[*]Props
+[*]Shift, level, soften, slope and ditch
+[*]Sand
+[/list]
+The slider moves to match when you switch tools. Your sizes are kept when you quit and are shared by all your cities.
+
+[h1]Good to know[/h1]
+[list]
+[*]Made for use with Extra Landscaping Tools.
+[*]Trees and props start on Single the first time.
+[*]The brush shape is still shared between tools.
+[*]Forest Brush Revisited has its own size setting, and this mod does not change it.
+[*]Works in cities only, not in the map or asset editors.
+[*]Nothing is stored in your save, so you can remove it at any time.
+[*]To start over, use "Reset all brush sizes" in the mod's options.
+[/list]
+
+CHANGE NOTE
+First release.
+
+REQUIRED ITEM (add on the Workshop page after uploading)
+Extra Landscaping Tools: https://steamcommunity.com/sharedfiles/filedetails/?id=502750307
